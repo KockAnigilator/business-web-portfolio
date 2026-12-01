@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Демонстрационный сайт цветочной мастерской Пион с подбором букета по поводу и бюджету.">
+  <title>Пион — цветочная мастерская</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="shell">
+    <a class="wordmark" href="#top">пион<span aria-hidden="true">✿</span></a>
+    <nav aria-label="Навигация"><a href="#bouquets">Букеты</a><a href="#faq">Доставка</a></nav>
+  </header>
+  <main id="top">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Цветочная мастерская</p>
+        <h1 id="hero-title">Цветы<br>к случаю.</h1>
+        <p>Собираем букеты из сезонных цветов. Выбери повод, бюджет и размер — покажем, что подойдёт.</p>
+        <a class="button" href="#bouquets">Подобрать букет <span aria-hidden="true">↘</span></a>
+      </div>
+      <img src="assets/hero.webp" alt="Букет из садовых роз, ранункулюсов и зелени" width="1000" height="1200" fetchpriority="high">
+    </section>
+    <section class="catalog" id="bouquets" aria-labelledby="catalog-title">
+      <div class="shell section">
+        <h2 id="catalog-title">Подбор букета</h2>
+        <div class="filters">
+          <label>Повод<select id="occasion"><option value="">Любой</option><option value="birthday">День рождения</option><option value="thanks">Благодарность</option><option value="date">Свидание</option></select></label>
+          <label>Бюджет<select id="budget"><option value="">Любой</option><option value="3000">До 3 000 ₽</option><option value="4500">До 4 500 ₽</option><option value="6000">До 6 000 ₽</option></select></label>
+        </div>
+        <p id="count" role="status">4 букета</p>
+        <div class="bouquets">
+          <article data-price="2700" data-occasions="thanks date"><span class="chip" aria-hidden="true">✿</span><div><h3>Тёплое утро</h3><p>Светлые розы и мягкие оттенки зелени.</p></div><strong>2 700 ₽</strong><button class="button secondary" type="button" data-choose>Выбрать</button></article>
+          <article data-price="3600" data-occasions="birthday thanks"><span class="chip" aria-hidden="true">✿</span><div><h3>Сад после дождя</h3><p>Пышный букет с сезонными цветами и зеленью.</p></div><strong>3 600 ₽</strong><button class="button secondary" type="button" data-choose>Выбрать</button></article>
+          <article data-price="4400" data-occasions="birthday date"><span class="chip" aria-hidden="true">✿</span><div><h3>Коралловый вечер</h3><p>Насыщенные коралловые и винные оттенки.</p></div><strong>4 400 ₽</strong><button class="button secondary" type="button" data-choose>Выбрать</button></article>
+          <article data-price="5600" data-occasions="birthday"><span class="chip" aria-hidden="true">✿</span><div><h3>Большой жест</h3><p>Объёмный асимметричный букет с садовыми розами.</p></div><strong>5 600 ₽</strong><button class="button secondary" type="button" data-choose>Выбрать</button></article>
+        </div>
+        <p id="empty" hidden>Букетов под эти условия пока нет. Попробуй изменить бюджет или повод.</p>
+      </div>
+    </section>
+    <section class="shell section order" id="order" hidden aria-labelledby="order-title">
+      <div><h2 id="order-title">Собери заказ</h2><p id="picked"></p></div>
+      <form id="order-form">
+        <label>Размер<select id="size"><option value="0">Классический</option><option value="1200">Большой · +1 200 ₽</option></select></label>
+        <label class="check"><input type="checkbox" id="card"> Добавить открытку · +150 ₽</label>
+        <p>Итого <output id="total" aria-live="polite"></output></p>
+        <button class="button" type="submit">Сформировать заказ ↗</button>
+        <p class="note">Демо-заказ. Оплата и отправка отключены.</p>
+        <p id="order-result" role="status"></p>
+      </form>
+    </section>
+    <section class="shell section faq" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Как получить букет</h2>
+      <details><summary>Как сохранить букет свежим?</summary><p>Подрежь стебли наискосок, поставь цветы в чистую воду и держи их подальше от батареи.</p></details>
+      <details><summary>Будет ли точь-в-точь как на фото?</summary><p>Состав зависит от сезона. При замене сохраняем палитру и объём букета.</p></details>
+    </section>
+  </main>
+  <footer class="shell"><p>Пион · демонстрационный сайт</p><a href="../index.html">Все проекты ↗</a></footer>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Загородные дома, планировки и этапы строительства. Концепт сайта строительной компании КРОНА.">
+  <title>КРОНА — загородное строительство</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class='mark' aria-hidden='true'>⌂</span>КРОНА</a>
+    <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false">Меню</button>
+    <nav id="navigation" aria-label="Навигация">
+      <a href="#projects">Проекты</a>
+      <a href="#process">Этапы</a>
+      <a href="#contact">Связаться</a>
+    </nav>
+    <a class="btn desktop-cta" href="#contact">Обсудить проект <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main>
+<section class="hero wrap" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <span class="eyebrow">Загородное строительство</span>
+    <h1 id="hero-title">Дом среди<br> деревьев.</h1>
+    <p>Проектируем и строим загородные дома. Учитываем рельеф, свет и то, как вы хотите жить за городом.</p>
+    <div class="actions"><a class="btn" href="#projects">Посмотреть проекты <span aria-hidden="true">↘</span></a></div>
+  </div>
+  <figure>
+    <img src="assets/hero.webp" width="1500" height="844" alt="Одноэтажный дом из дерева и стекла среди сосен" fetchpriority="high">
+    <figcaption><span>Лесной контур</span><span>Концепт дома · 128 м²</span></figcaption>
+  </figure>
+</section>
+<section class="projects section" id="projects"><div class="wrap">
+  <div class="section-head"><h2>Проекты домов</h2><p>Отфильтруйте проекты по площади и этажности. Выбранные варианты можно сравнить.</p></div>
+  <div class="project-controls" aria-label="Фильтры проектов" role="group">
+    <label>Этажность<select id="floors-filter"><option value="">Любая</option><option value="1">Один этаж</option><option value="2">Два этажа</option></select></label>
+    <label>Площадь<select id="area-filter"><option value="">Любая</option><option value="100">До 100 м²</option><option value="150">До 150 м²</option><option value="180">До 180 м²</option></select></label>
+    <button class="btn ghost" id="reset-filters" type="button">Сбросить фильтры</button>
+    <p id="project-count" aria-live="polite">3 проекта</p>
+  </div>
+  <div class="project-grid">
+    <article class="project-card" data-area="128" data-floors="1" data-bedrooms="3" data-plot="Лесной участок">
+      <img src="assets/hero.webp" alt="Одноэтажный дом из дерева и стекла среди сосен" width="1500" height="844" loading="lazy">
+      <div class="project-body">
+        <p class="project-spec">128 м² · 1 этаж · 3 спальни</p>
+        <h3>Лесной контур</h3>
+        <p>Три спальни, кухня-гостиная с панорамным остеклением и терраса вдоль фасада.</p>
+        <div class="project-actions">
+          <a href="#contact" data-service="Лесной контур">Обсудить ↗</a>
+          <label><input type="checkbox" data-compare> <span>Сравнить<span class="sr-only"> проект «Лесной контур»</span></span></label>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" data-area="164" data-floors="2" data-bedrooms="4" data-plot="Участок с перепадом высот">
+      <img src="assets/slope.webp" alt="Двухэтажный дом с террасой на лесном склоне" width="1200" height="750" loading="lazy">
+      <div class="project-body">
+        <p class="project-spec">164 м² · 2 этажа · 4 спальни</p>
+        <h3>Тёплый склон</h3>
+        <p>Общая зона выходит на террасу, а спальни верхнего этажа обращены к лесу.</p>
+        <div class="project-actions">
+          <a href="#contact" data-service="Тёплый склон">Обсудить ↗</a>
+          <label><input type="checkbox" data-compare> <span>Сравнить<span class="sr-only"> проект «Тёплый склон»</span></span></label>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" data-area="92" data-floors="1" data-bedrooms="2" data-plot="Открытый участок">
+      <img src="assets/shore.webp" alt="Деревянный одноэтажный дом у озера" width="1200" height="750" loading="lazy">
+      <div class="project-body">
+        <p class="project-spec">92 м² · 1 этаж · 2 спальни</p>
+        <h3>Тихий берег</h3>
+        <p>Две спальни, кухня-гостиная и крытая терраса для ужинов на открытом воздухе.</p>
+        <div class="project-actions">
+          <a href="#contact" data-service="Тихий берег">Обсудить ↗</a>
+          <label><input type="checkbox" data-compare> <span>Сравнить<span class="sr-only"> проект «Тихий берег»</span></span></label>
+        </div>
+      </div>
+    </article>
+  </div>
+  <p class="project-empty" id="project-empty" hidden>Под эти параметры пока нет проектов. Измените этажность или площадь.</p>
+  <div class="compare-bar">
+    <p id="compare-state" aria-live="polite">Выберите два проекта для сравнения.</p>
+    <div class="actions"><button class="btn ghost" id="clear-selection" type="button" hidden>Очистить выбор</button><button class="btn" id="show-compare" type="button" aria-controls="compare-panel" aria-expanded="false" disabled>Сравнить проекты</button></div>
+  </div>
+  <section class="compare-panel" id="compare-panel" aria-labelledby="compare-title" hidden>
+    <h3 id="compare-title" tabindex="-1">Сравнение проектов</h3>
+    <table>
+      <thead></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+</div></section>
+<section class="section wrap" id="process">
+  <div class="section-head"><h2>От участка до ключей</h2></div>
+  <ol class="timeline"><li><h3>Знакомимся с участком</h3><p>Изучаем подъезд, рельеф и расположение будущего дома.</p></li><li><h3>Готовим проект и смету</h3><p>Согласуем планировку, материалы, этапы и бюджет.</p></li><li><h3>Строим и сдаём дом</h3><p>Фиксируем результаты по этапам и проходим итоговую приёмку вместе.</p></li></ol>
+</section>
+<section class="contact section" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Расскажите о будущем доме</h2>
+      <p>Если участок уже есть, укажите район и примерную площадь. Если ещё выбираете, опишите, что для вас важно.</p>
+    </div>
+    <form>
+      <label>Имя<input autocomplete="given-name" required maxlength="80" placeholder="Как к вам обращаться"></label>
+      <label>Телефон<input type="tel" autocomplete="tel" required pattern="[+0-9][0-9 +\-\(\)]{6,19}" title="Введите от 7 до 20 символов: цифры, пробелы, скобки или дефисы" placeholder="+7 900 000-00-00"></label>
+      <label>Проект<select required><option value="">Выберите вариант</option><option>Лесной контур</option><option>Тёплый склон</option><option>Тихий берег</option><option>Индивидуальный проект</option></select></label>
+      <label>Участок и пожелания<textarea maxlength="300" placeholder="Например, участок 12 соток и три спальни"></textarea></label>
+      <button class="btn" type="submit">Проверить заявку <span aria-hidden="true">↗</span></button>
+      <p class="hint">Демо-форма. Для проверки подойдут вымышленные данные.</p>
+      <output aria-live="polite"></output>
+    </form>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><p>КРОНА · Демонстрационный сайт для портфолио</p><a href="../index.html">Все проекты ↗</a></div></footer>
+</body>
+</html>

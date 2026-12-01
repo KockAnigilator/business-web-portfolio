@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Сайт вымышленной кофейни Зерно. Меню кофе, сезонных напитков и выпечки.">
+  <title>Зерно — кофе и выпечка</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header id="top">
+    <div class="shell header">
+      <a class="wordmark" href="#top">ЗЕРНО<span aria-hidden="true">.</span></a>
+      <nav aria-label="Навигация"><a href="#menu">Меню</a><a href="#visit">Как работаем</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Кофе и выпечка</p>
+        <h1 id="hero-title">Сначала<br>кофе.</h1>
+        <p>Готовим эспрессо и фильтр, печём круассаны и меняем сезонное меню вместе с погодой.</p>
+        <a class="button" href="#menu">Открыть меню <span aria-hidden="true">↘</span></a>
+      </div>
+      <img src="assets/hero.webp" alt="Флэт-уайт в синей чашке и свежий круассан" width="1440" height="900" fetchpriority="high">
+    </section>
+    <section id="menu" class="section shell" aria-labelledby="menu-title">
+      <h2 id="menu-title">Меню</h2>
+      <div class="menu-tools">
+        <div class="pills" aria-label="Раздел меню"><button type="button" data-category="" aria-pressed="true">Всё</button><button type="button" data-category="coffee" aria-pressed="false">Кофе</button><button type="button" data-category="season" aria-pressed="false">Сезонное</button><button type="button" data-category="pastry" aria-pressed="false">Выпечка</button></div>
+        <label class="check"><input type="checkbox" id="no-caffeine"> Без кофеина</label>
+      </div>
+      <p id="matches" role="status">6 позиций</p>
+      <div class="menu">
+        <article data-type="coffee" data-caffeine="yes"><div><p>Кофе</p><h3>Флэт-уайт</h3><p>Двойной эспрессо и молоко · 200 мл</p></div><strong>260 ₽</strong></article>
+        <article data-type="coffee" data-caffeine="yes"><div><p>Кофе</p><h3>Фильтр</h3><p>Зерно меняется по сезону · 250 мл</p></div><strong>220 ₽</strong></article>
+        <article data-type="season" data-caffeine="no"><div><p>Сезонное</p><h3>Яблочный пунш</h3><p>Яблоко, корица и лимон · 300 мл</p></div><strong>290 ₽</strong></article>
+        <article data-type="season" data-caffeine="yes"><div><p>Сезонное</p><h3>Грушевый латте</h3><p>Эспрессо, груша и ваниль · 300 мл</p></div><strong>330 ₽</strong></article>
+        <article data-type="pastry" data-caffeine="no"><div><p>Выпечка</p><h3>Круассан</h3><p>Слоёное тесто на сливочном масле</p></div><strong>190 ₽</strong></article>
+        <article data-type="pastry" data-caffeine="no"><div><p>Выпечка</p><h3>Миндальный круассан</h3><p>Миндальный крем и хрустящие лепестки</p></div><strong>270 ₽</strong></article>
+      </div>
+      <p id="empty" hidden>В этом разделе нет позиций без кофеина. Отключи фильтр или выбери другой раздел.</p>
+    </section>
+    <section class="visit" id="visit">
+      <div class="shell section visit-inner">
+        <div><h2>Заходи на кофе</h2><p>Напитки можно взять с собой. Выпечку достаём из печи утром.</p></div>
+        <dl><div><dt>Пн–Пт</dt><dd>08:00–20:00</dd></div><div><dt>Сб–Вс</dt><dd>09:00–20:00</dd></div></dl>
+      </div>
+    </section>
+  </main>
+  <footer class="shell"><p>Зерно · демонстрационный сайт</p><a href="../index.html">Все проекты ↗</a></footer>
+</body>
+</html>

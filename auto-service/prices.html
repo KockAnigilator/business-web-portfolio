@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Демонстрационный прайс автосервиса с поиском и фильтрами.">
+  <title>Цены · ПИТСТОП</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="catalog.js" defer></script>
+  <script src="prices.js" defer></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">К содержанию</a>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">▰</span>ПИТСТОП</a>
+    <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false">Меню</button>
+    <nav id="navigation" aria-label="Навигация">
+      <a href="index.html">Главная</a>
+      <a href="services.html">Услуги</a>
+      <a href="prices.html" aria-current="page">Цены</a>
+      <a href="visit.html">Перед визитом</a>
+      <a href="booking.html" class="nav-booking">Запись <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head"><div class="wrap"><h1>Цены на работы</h1><p>Найдите услугу по названию или выберите раздел. Запчасти и расходники рассчитываются отдельно.</p></div></section>
+<section class="section wrap prices" aria-label="Прайс">
+  <div class="price-controls">
+    <label>Поиск по названию <input type="search" id="price-search" placeholder="Например, колодки"></label>
+    <label>Раздел <select id="price-category"><option value="">Все разделы</option><option value="diagnostics">Диагностика</option><option value="maintenance">Плановое ТО</option><option value="repair">Тормоза и подвеска</option></select></label>
+  </div>
+  <p id="price-count" aria-live="polite"></p>
+  <div class="price-list" id="price-list"></div>
+  <p id="price-empty" hidden>Услуги не найдены. Проверьте запрос или выберите другой раздел.</p>
+  <noscript>Для поиска и просмотра прайса включите JavaScript.</noscript>
+</section>
+</main>
+<footer><div class="wrap"><div><a class="brand" href="index.html">ПИТСТОП</a><p>Демонстрационный сайт независимого автосервиса</p></div><a href="../index.html">Все проекты ↗</a></div></footer>
+</body>
+</html>

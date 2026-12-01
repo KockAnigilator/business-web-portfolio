@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Полировка, защитные покрытия и уход за салоном. Концепт сайта студии детейлинга ФАЗА.">
+  <title>ФАЗА — студия детейлинга</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class='mark' aria-hidden='true'>◒</span>ФАЗА</a>
+    <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false">Меню</button>
+    <nav id="navigation" aria-label="Навигация">
+      <a href="#services">Услуги</a>
+      <a href="#process">Как работаем</a>
+      <a href="#estimate">Калькулятор</a>
+    </nav>
+    <a class="btn desktop-cta" href="#estimate">Рассчитать стоимость <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <img src="assets/hero.webp" width="1500" height="667" alt="Графитовый спортивный автомобиль в студии детейлинга" fetchpriority="high">
+  <div class="wrap hero-copy">
+    <span class="eyebrow">Студия детейлинга</span>
+    <h1 id="hero-title">Блеск в каждой<br><em>детали.</em></h1>
+    <p>Восстанавливаем блеск кузова, защищаем покрытие и возвращаем салону ощущение чистоты.</p>
+    <div class="actions"><a class="btn" href="#estimate">Рассчитать стоимость <span aria-hidden="true">↘</span></a><a class="btn ghost" href="#services">Услуги студии</a></div>
+  </div>
+</section>
+<section class="section wrap" id="services">
+  <div class="section-head"><h2>Уход за автомобилем</h2><p>Осматриваем автомобиль и подбираем объём работ под состояние кузова или салона.</p></div>
+  <div class="cards">
+    <article><span class="eyebrow">Кузов · от 10 900 ₽</span><h3>Полировка</h3><p>Убираем следы моек и мелкие царапины, чтобы вернуть кузову ровный блеск.</p><a href="#estimate" data-service="Полировка">Выбрать полировку ↗</a></article>
+    <article><span class="eyebrow">Защита · от 15 900 ₽</span><h3>Керамика</h3><p>Готовим поверхность и наносим покрытие, которое облегчает регулярный уход.</p><a href="#estimate" data-service="Керамика">Выбрать керамику ↗</a></article>
+    <article><span class="eyebrow">Интерьер · от 7 900 ₽</span><h3>Химчистка</h3><p>Чистим сиденья, ковры и панели средствами, подобранными под материал.</p><a href="#estimate" data-service="Химчистка">Выбрать химчистку ↗</a></article>
+  </div>
+</section>
+<section class="process section" id="process"><div class="wrap">
+  <div class="process-feature">
+    <img src="assets/polish.webp" alt="Мастер полирует кузов орбитальной машинкой" width="1200" height="750" loading="lazy">
+    <div><span class="eyebrow">Как работаем</span><h2>Результат виден при студийном свете</h2><p>Осматриваем кузов под разными углами, чтобы заметить разводы и мелкие дефекты покрытия.</p></div>
+  </div>
+  <ol><li><h3>Осмотр</h3><p>Проверяем покрытие и обсуждаем желаемый результат.</p></li><li><h3>Согласование</h3><p>Фиксируем объём, стоимость и время выдачи.</p></li><li><h3>Приёмка</h3><p>Показываем результат при студийном свете и объясняем, как за ним ухаживать.</p></li></ol>
+</div></section>
+<section class="estimate section" id="estimate">
+  <div class="wrap" id="contact">
+    <div class="section-head"><h2>Рассчитайте уход</h2><p>Цена зависит от размера автомобиля и выбранных работ. Итоговую стоимость студия уточняет после осмотра.</p></div>
+    <div class="estimate-grid">
+      <form id="estimate-form" aria-label="Параметры расчёта">
+        <label for="vehicle">Класс автомобиля</label>
+        <select id="vehicle">
+          <option value="1">Легковой · хэтчбек или седан</option>
+          <option value="1.2">Кроссовер или универсал</option>
+          <option value="1.35">Внедорожник или минивэн</option>
+        </select>
+        <fieldset>
+          <legend>Услуги</legend>
+          <label class="estimate-option"><input type="checkbox" value="Полировка" data-price="10900" checked><span>Полировка кузова</span></label>
+          <label class="estimate-option"><input type="checkbox" value="Керамика" data-price="15900"><span>Керамическое покрытие</span></label>
+          <label class="estimate-option"><input type="checkbox" value="Химчистка" data-price="7900"><span>Химчистка салона</span></label>
+        </fieldset>
+      </form>
+      <aside class="estimate-summary" aria-label="Расчёт">
+        <span class="eyebrow">Ориентировочная стоимость</span>
+        <output id="estimate-total" for="vehicle" aria-live="polite">10 900 ₽</output>
+        <ul id="estimate-lines"></ul>
+        <button class="btn" id="estimate-download" type="button">Скачать расчёт <span aria-hidden="true">↓</span></button>
+        <p>Демонстрационный прайс</p>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><p>ФАЗА · Демонстрационный сайт для портфолио</p><a href="../index.html">Все проекты ↗</a></div></footer>
+</body>
+</html>

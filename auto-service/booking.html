@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Демонстрационная запись в автосервис по услуге, дате и времени.">
+  <title>Запись на сервис · ПИТСТОП</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="catalog.js" defer></script>
+  <script src="booking.js" defer></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">К содержанию</a>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">▰</span>ПИТСТОП</a>
+    <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false">Меню</button>
+    <nav id="navigation" aria-label="Навигация">
+      <a href="index.html">Главная</a>
+      <a href="services.html">Услуги</a>
+      <a href="prices.html">Цены</a>
+      <a href="visit.html">Перед визитом</a>
+      <a href="booking.html" aria-current="page" class="nav-booking">Запись <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head"><div class="wrap"><h1>Запись на сервис</h1><p>Выберите работу, день и время. Демо-запись сохраняется в этом браузере.</p></div></section>
+<section class="section wrap booking-layout" aria-label="Бронирование времени">
+  <form id="booking-form">
+    <div class="booking-fields">
+      <label>Услуга <select id="booking-service" required></select></label>
+      <label>День визита <select id="booking-date" required></select></label>
+    </div>
+    <fieldset><legend>Время начала</legend><div class="slots" id="booking-slots"></div><p id="slot-status" aria-live="polite"></p></fieldset>
+    <p class="booking-summary" id="booking-summary"></p>
+    <button class="btn" type="submit" disabled>Сохранить демо-запись <span aria-hidden="true">↗</span></button>
+    <p id="booking-status" role="status" tabindex="-1"></p>
+    <noscript>Для выбора времени включите JavaScript.</noscript>
+  </form>
+  <aside class="booking-history" aria-labelledby="history-title">
+    <h2 id="history-title">Ваши записи</h2>
+    <p id="history-empty">Пока нет записей.</p>
+    <div id="booking-history"></div>
+    <p class="storage-note" id="storage-note" hidden>Хранилище браузера недоступно. Записи действуют до закрытия или обновления страницы.</p>
+  </aside>
+</section>
+</main>
+<footer><div class="wrap"><div><a class="brand" href="index.html">ПИТСТОП</a><p>Демонстрационный сайт независимого автосервиса</p></div><a href="../index.html">Все проекты ↗</a></div></footer>
+</body>
+</html>
