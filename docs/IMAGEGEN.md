@@ -1,0 +1,16 @@
+# Иллюстрации
+
+Файлы `assets/hero.webp` созданы встроенным ImageGen по следующим запросам:
+
+- **ФАЗА.** Photorealistic editorial website hero, very wide cinematic frame: dark titanium unbranded sports coupe viewed low from front three quarters, positioned on the right two thirds, in a dark premium auto detailing studio with narrow cold-white ceiling light strips and subtle purple reflections. Left third almost black, negative space. No text, no logos, no watermarks.
+- **КРОНА.** Photorealistic architecture editorial, landscape website hero. Low modern single-storey house made of warm timber, dark steel and glass, big glazed facade, nestled among mature pines on a natural plot, warm sunset and long shadows. Natural greens, calm restrained architecture, eye-level composition, house clearly visible at center. No text, people or logos.
+- **ПИТСТОП.** Photorealistic editorial landscape website hero: an independent modern car repair garage, silver unbranded sedan on workshop lift, foreground tool trolley, mechanic in dark navy workwear inspecting front wheel, bold blue tool cabinets and warm yellow workshop details. Natural realistic light, candid professional photography, wide frame. No text or logos.
+
+Дополнительные иллюстрации созданы встроенным ImageGen:
+
+- `construction/assets/slope.webp` · Photorealistic high-end architectural portfolio: modern two-storey country house on a gentle wooded slope, dark vertical larch cladding, long ground floor terrace facing downhill, upper floor offset with large windows. Wide environmental exterior photo, diffuse cloudy forest light, natural terrain. Landscape 16:10. No text, people, watermark.
+- `construction/assets/shore.webp` · Photorealistic high-end architectural portfolio: compact 92 square meter single-storey cottage beside a still lake, natural timber siding, modest pitched roof, covered terrace, reeds and wild grass in foreground. Wide architectural editorial photograph in warm evening light, landscape 16:10. No text, people, watermark.
+- `detailing/assets/polish.webp` · Photorealistic dark premium automotive detailing editorial photograph, close-up of gloved detailer using orbital polisher on glossy graphite sportscar front fender with cool white and subtle violet overhead reflections. Focus on the tool and pristine realistic paint, angular art direction, landscape 16:10. No logos, watermark or text.
+
+- `florist/assets/hero.webp` · Встроенный ImageGen. Photorealistic floral design editorial for independent flower studio website. A generously textured hand-tied bouquet of vivid coral ranunculus, burgundy dahlias, dusty pink garden roses and green foliage on a warm blush pink studio table, side sunlight with warm shadows. Close image, portrait-oriented 4:5 composition, no text, no logos, no people.
+- `coffee-shop/assets/hero.webp` · Встроенный ImageGen. Photorealistic editorial photography for a modern independent specialty coffee shop. A cobalt blue ceramic cup of flat white with a neat latte art rosette and a flaky croissant on brushed stainless steel counter, directional morning sunlight and partly visible cafe interior creating textured shadows. Rich deep cobalt and toasted wheat, wide landscape composition, no type, logos or people.
